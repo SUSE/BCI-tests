@@ -441,7 +441,7 @@ def test_no_orphaned_packages(container_per_test: ContainerData) -> None:
     # kubic-locale-archive should be replaced by glibc-locale-base in the containers
     # but that is a few bytes larger so we accept it as an exception
     eula_package = "skelcd-EULA-bci"
-    if OS_VERSION.startswith("16.1"):
+    if OS_VERSION.startswith("16.2"):
         eula_package = "skelcd-EULA-SLES"
     elif OS_VERSION.startswith("16"):
         eula_package = "skelcd-EULA-BCI"
