@@ -1162,6 +1162,12 @@ KEA_CONTAINERS = [
     )
 ]
 
+if OS_VERSION in ("16.2",):
+    KERNEL_MODULE_CONTAINER = create_BCI(
+        build_tag=f"{BCI_CONTAINER_PREFIX}/bci-sle16-kernel-module-devel:{OS_CONTAINER_TAG}",
+        available_versions=["16.2"],
+        bci_type=ImageType.OS,
+    )
 if OS_VERSION in ("16.1",):
     KERNEL_MODULE_CONTAINER = create_BCI(
         build_tag=f"{BCI_CONTAINER_PREFIX}/bci-sle16-kernel-module-devel:{OS_CONTAINER_TAG}",
