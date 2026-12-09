@@ -16,6 +16,7 @@ from pytest_container.runtime import LOCALHOST
 from bci_tester.data import OPENJDK_11_CONTAINER
 from bci_tester.data import OPENJDK_17_CONTAINER
 from bci_tester.data import OPENJDK_21_CONTAINER
+from bci_tester.data import OPENJDK_25_BASE_CONTAINER
 from bci_tester.data import OPENJDK_25_CONTAINER
 from bci_tester.data import OPENJDK_25_MICRO_CONTAINER
 from bci_tester.data import OPENJDK_27_CONTAINER
@@ -102,6 +103,12 @@ CONTAINER_IMAGES_CASSANDRA = [
         ),
         pytest.param(
             OPENJDK_25_CONTAINER,
+            "25",
+            marks=OPENJDK_25_CONTAINER.marks,
+            id=OPENJDK_25_CONTAINER.id,
+        ),
+        pytest.param(
+            OPENJDK_25_BASE_CONTAINER,
             "25",
             marks=OPENJDK_25_CONTAINER.marks,
             id=OPENJDK_25_CONTAINER.id,

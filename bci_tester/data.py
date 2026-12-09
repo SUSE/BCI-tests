@@ -645,7 +645,11 @@ OPENJDK_DEVEL_21_CONTAINER = create_BCI(
 )
 OPENJDK_25_CONTAINER = create_BCI(
     build_tag="bci/openjdk:25",
-    available_versions=_DEFAULT_NONBASE_OS_VERSIONS,
+    available_versions=_DEFAULT_NONBASE_SLE_VERSIONS,
+)
+OPENJDK_25_BASE_CONTAINER = create_BCI(
+    build_tag="bci/openjdk:25",
+    available_versions=["tumbleweed"],
 )
 OPENJDK_25_MICRO_CONTAINER = create_BCI(
     build_tag="bci/openjdk:25-micro",
@@ -660,7 +664,7 @@ OPENJDK_JDK_25_CONTAINER = create_BCI(
     available_versions=_DEFAULT_NONBASE_SLFOPLUS_VERSIONS,
 )
 OPENJDK_27_CONTAINER = create_BCI(
-    build_tag="bci/openjdk:27",
+    build_tag="bci/openjdk:27-base",
     available_versions=["tumbleweed"],
 )
 OPENJDK_27_MICRO_CONTAINER = create_BCI(
