@@ -730,6 +730,7 @@ AMD_CONTAINERS = [
         custom_entry_point="/bin/sh",
     )
     for driver_ver, os_ver in (
+        ("31.70.1", "16.1"),
         ("31.70.1", "16.0"),
         ("31.60", "16.0"),
         ("31.50", "16.0"),
