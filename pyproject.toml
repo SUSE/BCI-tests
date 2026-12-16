@@ -252,6 +252,8 @@ markers = [
     'postgres_17-contrib',
     'postgres_18',
     'postgres_18-contrib',
+    'postgres_19',
+    'postgres_19-contrib',
     'pr-helper_1.8',
     'pr-helper_1.9',
     'prometheus_2',
