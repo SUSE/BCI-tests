@@ -705,7 +705,7 @@ NODEJS_BASE_CONTAINERS = [
     )
     for node_version, available_versions in (
         (22, ("15.7",)),
-        (24, _DEFAULT_NONBASE_SLFOPLUS_VERSIONS),
+        (24, ("16.1",)),
         (26, ["tumbleweed"]),
     )
 ]
@@ -716,7 +716,7 @@ NODEJS_MICRO_CONTAINERS = [
         available_versions=available_versions,
     )
     for node_version, available_versions in (
-        (24, _DEFAULT_NONBASE_SLFOPLUS_VERSIONS),
+        (24, ("16.1",)),
         (26, ["tumbleweed"]),
     )
 ]
