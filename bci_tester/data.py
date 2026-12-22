@@ -1265,10 +1265,7 @@ PROMETHEUS_CONTAINERS = [
         forwarded_ports=[PortForwarding(container_port=9090)],
         available_versions=versions,
     )
-    for tag, versions in (
-        ("3", _DEFAULT_NONBASE_SLE_VERSIONS),
-        ("3", ("tumbleweed",)),
-    )
+    for tag, versions in (("3", ("15.7", "tumbleweed")),)
 ]
 
 ALERTMANAGER_CONTAINERS = [
