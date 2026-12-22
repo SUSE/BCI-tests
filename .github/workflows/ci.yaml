@@ -256,6 +256,8 @@ jobs:
             os_version: "16.2"
           - toxenv: fips
             os_version: "16.2"
+          - toxenv: repository
+            os_version: "16.2"
           - toxenv: amd
             os_version: 15.7-third-party
           - toxenv: amd
