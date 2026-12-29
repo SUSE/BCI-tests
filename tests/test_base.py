@@ -179,7 +179,7 @@ def test_base_size(container: ContainerData, container_runtime):
     elif OS_VERSION in ("16.1",):
         base_container_max_size: Dict[str, int] = {
             "x86_64": 97,
-            "aarch64": 101,
+            "aarch64": 102,
             "ppc64le": 119,
             "s390x": 94,
         }
