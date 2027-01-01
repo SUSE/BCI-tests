@@ -108,7 +108,7 @@ def digest_xoflen(digest: str) -> str:
     for variable-length hash functions."""
     param: str = ""
 
-    if OS_VERSION in ("15.4", "15.5"):
+    if OS_VERSION in ("15.5",):
         return param
 
     if digest in ("shake128",):
@@ -367,7 +367,7 @@ def test_gcrypt_binary(container_per_test: ContainerData) -> None:
             msg in non_fips_call.stderr for msg in expected_msg
         )
 
-        if not rejected and OS_VERSION in ("15.4", "15.5"):
+        if not rejected and OS_VERSION in ("15.5",):
             pytest.xfail(
                 reason="bsc#1229856 - libgcrypt computes hashes of non-FIPS digests",
             )
