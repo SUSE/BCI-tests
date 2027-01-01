@@ -1147,10 +1147,10 @@ KUBECTL_CONTAINERS = [
     for kubectl_ver, os_versions in (
         ("oldstable", ("15.7",)),
         ("stable", ("15.7",)),
-        ("1.34", ("tumbleweed",)),
         ("1.35", ("tumbleweed",)),
         ("1.36", ("tumbleweed",)),
         ("1.37", ("tumbleweed",)),
+        ("1.38", ("tumbleweed",)),
     )
 ]
 
@@ -1472,7 +1472,7 @@ KUBEVIRT_CONTAINERS = (
             custom_entry_point="/bin/sh",
         )
         for kubevirt_version, service in product(
-            ("1.8", "1.9"),
+            ("1.8", "1.9", "1.10"),
             _kubevirt_services,
         )
     ]
@@ -1498,7 +1498,7 @@ KUBEVIRT_CONTAINERS = (
             custom_entry_point="/bin/sh",
         )
         for virt_template_version, service in product(
-            ("0.2",),
+            ("0.2", "0.3"),
             ("virt-template-apiserver", "virt-template-controller"),
         )
     ]
@@ -1530,7 +1530,9 @@ KUBEVIRT_CDI_CONTAINERS = [
         available_versions=("tumbleweed",),
         custom_entry_point="/bin/bash",
     )
-    for cdi_version, service in product(("1.65", "1.66"), _cdi_services)
+    for cdi_version, service in product(
+        ("1.65", "1.66", "1.67"), _cdi_services
+    )
 ]
 
 SPR_CONTAINERS = [
