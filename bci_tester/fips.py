@@ -16,7 +16,7 @@ NONFIPS_DIGESTS: Tuple[str, ...] = (
 )
 
 # OpenSSL 3.x in Tumbleweed dropped those as they're beyond deprecated
-if OS_VERSION in ("15.4", "15.5"):
+if OS_VERSION in ("15.5",):
     NONFIPS_DIGESTS += ("md4", "mdc2")
 
 #: FIPS compliant openssl digests

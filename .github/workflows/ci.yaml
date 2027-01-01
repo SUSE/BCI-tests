@@ -122,21 +122,9 @@ jobs:
           - "16.1"
           - "tumbleweed"
         include:
-          - toxenv: fips
-            testing_target: ibs-released
-            os_version: 15.4
           - toxenv: repository
             testing_target: ibs-released
             os_version: 15.5
-          - toxenv: all
-            testing_target: ibs-released
-            os_version: 15.4
-          - toxenv: base
-            testing_target: ibs-released
-            os_version: 15.4
-          - toxenv: metadata
-            testing_target: ibs-released
-            os_version: 15.4
           - toxenv: all
             testing_target: ibs-released
             os_version: 15.5
@@ -164,12 +152,6 @@ jobs:
           - toxenv: metadata
             testing_target: ibs-released
             os_version: 15.7-spr
-          - toxenv: all
-            os_version: 15.4
-          - toxenv: base
-            os_version: 15.4
-          - toxenv: metadata
-            os_version: 15.4
           - toxenv: all
             os_version: 15.5
           - toxenv: base
